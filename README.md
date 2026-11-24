@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “A random act of kindness, no matter how small, can make a tremendous impact on someone else's life.” — Roy T. Bennett
+> “The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way.” — Robert Kiyosaki
 
-<sub>Updated: 2026-11-11 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-11-24 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
