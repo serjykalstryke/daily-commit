@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way.” — Robert Kiyosaki
+> “We have to live life with a sense of urgency so not a minute is wasted.” — Les Brown
 
-<sub>Updated: 2026-11-24 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-11-25 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
