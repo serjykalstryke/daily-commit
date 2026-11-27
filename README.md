@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “We have to live life with a sense of urgency so not a minute is wasted.” — Les Brown
+> “It takes half your life before you discover life is a do-it-yourself project.” — Napoleon Hill
 
-<sub>Updated: 2026-11-25 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-11-27 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
