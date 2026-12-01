@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “One never does wrong by doing right.” — Norman Vincent Peale
+> “He who knows how to wait need make no concessions.” — Sigmund Freud
 
-<sub>Updated: 2026-11-30 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-01 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
