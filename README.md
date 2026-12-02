@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “He who knows how to wait need make no concessions.” — Sigmund Freud
+> “Absurdity is the ecstasy of intellectualism.” — Criss Jami
 
-<sub>Updated: 2026-12-01 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-02 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
