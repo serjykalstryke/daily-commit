@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “Absurdity is the ecstasy of intellectualism.” — Criss Jami
+> “Talk is cheap. Show me the code.” — Linus Torvalds
 
-<sub>Updated: 2026-12-02 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-03 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
