@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “The salvation of the world lies in the human heart.” — Vaclav Havel
+> “Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.” — Earl Nightingale
 
-<sub>Updated: 2026-12-07 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-08 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
