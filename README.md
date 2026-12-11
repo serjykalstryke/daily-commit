@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “It's much better to do good in a way that no one knows anything about it.” — Leo Tolstoy
+> “Programs must be written for people to read.” — Harold Abelson
 
-<sub>Updated: 2026-12-10 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-11 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
