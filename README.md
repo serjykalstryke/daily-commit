@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “Preoccupied with a single leaf you won't see the tree.” — Unknown
+> “It's your life-but only if you make it so.” — Eleanor Roosevelt
 
-<sub>Updated: 2026-12-26 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-27 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
