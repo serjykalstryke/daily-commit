@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “It's your life-but only if you make it so.” — Eleanor Roosevelt
+> “It is the power of thought that gives man power over nature.” — Hans Christian Andersen
 
-<sub>Updated: 2026-12-27 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-28 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
