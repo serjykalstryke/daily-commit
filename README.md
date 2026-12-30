@@ -2,7 +2,7 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “The difference between winning and losing is most often not quitting.” — Walt Disney
+> “Failure is feedback. Learn from it and move on.” — Jack Butcher
 
 <sub>Updated: 2026-12-29 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
