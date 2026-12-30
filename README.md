@@ -4,7 +4,7 @@
 <!-- TODAY_QUOTE_START -->
 > “Failure is feedback. Learn from it and move on.” — Jack Butcher
 
-<sub>Updated: 2026-12-29 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-30 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
