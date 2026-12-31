@@ -2,9 +2,9 @@
 
 ## Today’s Quote
 <!-- TODAY_QUOTE_START -->
-> “Failure is feedback. Learn from it and move on.” — Jack Butcher
+> “If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.” — Unknown
 
-<sub>Updated: 2026-12-30 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
+<sub>Updated: 2026-12-31 • Source: [ZenQuotes API](https://zenquotes.io/)</sub>
 <!-- TODAY_QUOTE_END -->
 ## Purpose
 
